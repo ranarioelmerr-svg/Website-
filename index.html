@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Favorite Place - Baguio City</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- header -->
+<div class="header" id="top">
+  <div class="logo">&#127956; BAGUIO</div>
+  <div class="site-title">My Favorite Place: Baguio City</div>
+  <div class="subtitle">The Summer Capital of the Philippines</div>
+</div>
+
+<!-- nav menu -->
+<div class="navbar">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- home -->
+<div class="content" id="home">
+  <h2>Home</h2>
+  <p>Baguio is a city up in the mountains of northern Luzon. It's known for its cold weather, pine trees, and chill vibe.</p>
+  <img class="featured" src="images/featured.jpg" alt="Featured view of Baguio City">
+  <p><b>Welcome!</b> Thanks for visiting my website! Hope you enjoy reading about Baguio, my favorite place.</p>
+</div>
+
+<!-- about -->
+<div class="content" id="about">
+  <h2>About</h2>
+  <p><b>Location:</b> Baguio is in the province of Benguet, around 250 km north of Manila. It's about 1,500 meters above sea level, so the weather is cool almost all year.</p>
+  <p><b>History:</b> The Ibaloi people lived here first. When the Americans came, they made Baguio a hill station to escape the heat, and Daniel Burnham helped plan the city. It became a chartered city in 1909.</p>
+  <p><b>Why I like it:</b> I love the fresh air and the cold weather. I also like Burnham Park, Session Road, and the strawberry taho. It's a good place to relax after a stressful school week.</p>
+</div>
+
+<!-- gallery -->
+<div class="content" id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="gallery-item"><img src="images/burnham-park.jpg" alt="Burnham Park"><div class="caption">Burnham Park</div></div>
+    <div class="gallery-item"><img src="images/mines-view.jpg" alt="Mines View Park"><div class="caption">Mines View Park</div></div>
+    <div class="gallery-item"><img src="images/pine-trees.jpg" alt="Pine trees in Baguio"><div class="caption">Pine Trees</div></div>
+    <div class="gallery-item"><img src="images/foggy-morning.jpg" alt="Foggy morning in Baguio"><div class="caption">Foggy Morning</div></div>
+    <div class="gallery-item"><img src="images/session-road.jpg" alt="Session Road"><div class="caption">Session Road</div></div>
+    <div class="gallery-item"><img src="images/strawberry-farm.jpg" alt="Strawberry Farm"><div class="caption">Strawberry Farm</div></div>
+  </div>
+</div>
+
+<!-- contact -->
+<div class="content" id="contact">
+  <h2>Contact</h2>
+  <div class="form-box">
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Type your message here"></textarea>
+
+      <button type="submit" class="btn submit">Submit</button>
+      <button type="reset" class="btn reset">Reset</button>
+    </form>
+  </div>
+</div>
+
+<!-- footer -->
+<div class="footer">
+  <div>Student Name: Ranario, Elmer Jr R.</div>
+  <div>BSCS / 1CS-B</div>
+  <div>Foggy Morning photo: Baguio City PIO / Neil Clark Ongchangco</div>
+  <div>&copy; <span id="year">2026</span> Ranario, Elmer Jr R. All rights reserved.</div>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
